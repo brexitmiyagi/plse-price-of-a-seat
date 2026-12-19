@@ -1,0 +1,21 @@
+
+Value per share today, WACC 12% (price $48.37). * = above today's price
+2033 end-market sales         Royalty 15%        Royalty 25%    Distributor 50%    Distributor 65%  Sells direct 100%
+$   250m                            0.61               1.91               2.12               2.97               2.57 
+$   500m                            2.82               5.53               7.53              11.45               9.90 
+$ 1,000m                            7.36              14.67              20.58              28.41              24.60 
+$ 1,500m                           12.84              23.81              33.62              45.37              40.13 
+$ 2,000m                           18.33              32.96              46.67              62.33*             55.66*
+$ 3,000m                           29.30              51.25*             72.76*             96.25*             86.72*
+
+Value per share today, WACC 10% (price $48.37). * = above today's price
+2033 end-market sales         Royalty 15%        Royalty 25%    Distributor 50%    Distributor 65%  Sells direct 100%
+$   250m                           -0.09               1.90               2.15               3.60               2.93 
+$   500m                            3.14               7.13               9.77              15.05              13.07 
+$ 1,000m                            9.64              19.68              27.39              37.96              33.59 
+$ 1,500m                           17.17              32.23              45.00              60.86*             54.91*
+$ 2,000m                           24.70              44.78              62.62*             83.76*             76.23*
+$ 3,000m                           39.76              69.88*             97.85*            129.56*            118.88*
+
+For scale: BSX whole EP business 2025 $3,325m (10-K). Medtronic's own PFA market estimate '>$12B' (Dec 2025 investor handout, no year or geography given).
+Upfront and milestone payments are excluded. $400m received in 2028-2031 adds roughly $4 a share at 12%.

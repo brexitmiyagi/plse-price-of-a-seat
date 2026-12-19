@@ -1,0 +1,61 @@
+wacc,peak_2033_end_market_sales_m,structure,value_per_share
+0.12,250,Royalty 15%,0.61
+0.12,250,Royalty 25%,1.91
+0.12,250,Distributor 50%,2.12
+0.12,250,Distributor 65%,2.97
+0.12,250,Sells direct 100%,2.57
+0.12,500,Royalty 15%,2.82
+0.12,500,Royalty 25%,5.53
+0.12,500,Distributor 50%,7.53
+0.12,500,Distributor 65%,11.45
+0.12,500,Sells direct 100%,9.9
+0.12,1000,Royalty 15%,7.36
+0.12,1000,Royalty 25%,14.67
+0.12,1000,Distributor 50%,20.58
+0.12,1000,Distributor 65%,28.41
+0.12,1000,Sells direct 100%,24.6
+0.12,1500,Royalty 15%,12.84
+0.12,1500,Royalty 25%,23.81
+0.12,1500,Distributor 50%,33.62
+0.12,1500,Distributor 65%,45.37
+0.12,1500,Sells direct 100%,40.13
+0.12,2000,Royalty 15%,18.33
+0.12,2000,Royalty 25%,32.96
+0.12,2000,Distributor 50%,46.67
+0.12,2000,Distributor 65%,62.33
+0.12,2000,Sells direct 100%,55.66
+0.12,3000,Royalty 15%,29.3
+0.12,3000,Royalty 25%,51.25
+0.12,3000,Distributor 50%,72.76
+0.12,3000,Distributor 65%,96.25
+0.12,3000,Sells direct 100%,86.72
+0.1,250,Royalty 15%,-0.09
+0.1,250,Royalty 25%,1.9
+0.1,250,Distributor 50%,2.15
+0.1,250,Distributor 65%,3.6
+0.1,250,Sells direct 100%,2.93
+0.1,500,Royalty 15%,3.14
+0.1,500,Royalty 25%,7.13
+0.1,500,Distributor 50%,9.77
+0.1,500,Distributor 65%,15.05
+0.1,500,Sells direct 100%,13.07
+0.1,1000,Royalty 15%,9.64
+0.1,1000,Royalty 25%,19.68
+0.1,1000,Distributor 50%,27.39
+0.1,1000,Distributor 65%,37.96
+0.1,1000,Sells direct 100%,33.59
+0.1,1500,Royalty 15%,17.17
+0.1,1500,Royalty 25%,32.23
+0.1,1500,Distributor 50%,45.0
+0.1,1500,Distributor 65%,60.86
+0.1,1500,Sells direct 100%,54.91
+0.1,2000,Royalty 15%,24.7
+0.1,2000,Royalty 25%,44.78
+0.1,2000,Distributor 50%,62.62
+0.1,2000,Distributor 65%,83.76
+0.1,2000,Sells direct 100%,76.23
+0.1,3000,Royalty 15%,39.76
+0.1,3000,Royalty 25%,69.88
+0.1,3000,Distributor 50%,97.85
+0.1,3000,Distributor 65%,129.56
+0.1,3000,Sells direct 100%,118.88
