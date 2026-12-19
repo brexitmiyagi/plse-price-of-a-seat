@@ -1,0 +1,31 @@
+target $60.00: equity $4,413m, EV $4,224m
+   needs  64.9x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 10%
+   needs  69.8x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 12%
+   needs  24.6x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 10%
+   needs  28.0x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 12%
+   2033 sales needed at 6.74x and 12%: $1,385m vs Street 2033 $334m
+   2033 sales needed at 9.3x and 12%: $1,004m vs Street 2033 $334m
+   2033 sales needed at 17.9x and 12%: $522m vs Street 2033 $334m
+target $67.20: equity $4,942m, EV $4,753m
+   needs  73.0x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 10%
+   needs  78.5x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 12%
+   needs  27.7x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 10%
+   needs  31.5x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 12%
+   2033 sales needed at 6.74x and 12%: $1,559m vs Street 2033 $334m
+   2033 sales needed at 9.3x and 12%: $1,130m vs Street 2033 $334m
+   2033 sales needed at 17.9x and 12%: $587m vs Street 2033 $334m
+target $77.00: equity $5,663m, EV $5,474m
+   needs  84.1x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 10%
+   needs  90.4x Street's own 2030 revenue ($95.27m) as EV/sales in 2030, at 12%
+   needs  31.9x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 10%
+   needs  36.2x Street's own 2033 revenue ($334.0m) as EV/sales in 2033, at 12%
+   2033 sales needed at 6.74x and 12%: $1,795m vs Street 2033 $334m
+   2033 sales needed at 9.3x and 12%: $1,301m vs Street 2033 $334m
+   2033 sales needed at 17.9x and 12%: $676m vs Street 2033 $334m
+comps (EV or equity at announcement / last fiscal-year revenue):
+   Abiomed / J&J Nov 2022       EV     $16,600m / $1,032m = 16.1x  (FY Mar-2022; plus CVR up to $35/sh)
+   Shockwave / J&J Apr 2024     EV     $13,100m / $730m = 17.9x  (CY2023)
+   Axonics / BSX Jan 2024       EV     $3,400m / $366m =  9.3x  (CY2023)
+   Silk Road / BSX Jun 2024     equity $1,260m / $177m =  7.1x  (CY2023)
+   Inari / Stryker Jan 2025     equity $4,900m / $575m =  8.5x  (TTM Sep-2024 from 10-Q quarters)
+   median 9.3x, mean 11.8x

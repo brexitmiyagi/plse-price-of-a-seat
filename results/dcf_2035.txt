@@ -1,0 +1,42 @@
+WACC 12%, terminal growth 3%, equity raised at $30.00
+case                                           2033 rev  2035 FCF   PV TV  new sh  $/share  vs px
+A independent, slow curve                           560       257   1,059    10.0    20.37   -58%
+B distribution 50%, fast curve, $100m up            624       283   1,167     0.0    27.71   -43%
+B' distribution 65%, fast curve, $100m up           811       394   1,625     0.0    38.32   -21%
+C licence 15% + $150m up + $250m miles              187       102     422     0.0    11.81   -76%
+C' licence 25% + $150m up + $250m miles             312       213     878     0.0    21.56   -55%
+D delay one year, slow, independent                 500       235     970    15.0    16.89   -65%
+E bull: independent on fast curve                 1,247       638   2,631     5.0    57.86   +20%
+
+WACC 12%, terminal growth 3%, equity raised at $48.37
+case                                           2033 rev  2035 FCF   PV TV  new sh  $/share  vs px
+A independent, slow curve                           560       257   1,059     6.2    21.34   -56%
+B distribution 50%, fast curve, $100m up            624       283   1,167     0.0    27.71   -43%
+B' distribution 65%, fast curve, $100m up           811       394   1,625     0.0    38.32   -21%
+C licence 15% + $150m up + $250m miles              187       102     422     0.0    11.81   -76%
+C' licence 25% + $150m up + $250m miles             312       213     878     0.0    21.56   -55%
+D delay one year, slow, independent                 500       235     970     9.3    18.04   -63%
+E bull: independent on fast curve                 1,247       638   2,631     3.1    59.28   +23%
+
+WACC 10%, terminal growth 3%, equity raised at $30.00
+case                                           2033 rev  2035 FCF   PV TV  new sh  $/share  vs px
+A independent, slow curve                           560       257   1,601    10.0    27.60   -43%
+B distribution 50%, fast curve, $100m up            624       283   1,764     0.0    36.97   -24%
+B' distribution 65%, fast curve, $100m up           811       394   2,457     0.0    51.26    +6%
+C licence 15% + $150m up + $250m miles              187       102     639     0.0    15.14   -69%
+C' licence 25% + $150m up + $250m miles             312       213   1,327     0.0    28.46   -41%
+D delay one year, slow, independent                 500       235   1,467    15.0    23.05   -52%
+E bull: independent on fast curve                 1,247       638   3,978     5.0    77.61   +60%
+
+WACC 10%, terminal growth 3%, equity raised at $48.37
+case                                           2033 rev  2035 FCF   PV TV  new sh  $/share  vs px
+A independent, slow curve                           560       257   1,601     6.2    28.90   -40%
+B distribution 50%, fast curve, $100m up            624       283   1,764     0.0    36.97   -24%
+B' distribution 65%, fast curve, $100m up           811       394   2,457     0.0    51.26    +6%
+C licence 15% + $150m up + $250m miles              187       102     639     0.0    15.14   -69%
+C' licence 25% + $150m up + $250m miles             312       213   1,327     0.0    28.46   -41%
+D delay one year, slow, independent                 500       235   1,467     9.3    24.62   -49%
+E bull: independent on fast curve                 1,247       638   3,978     3.1    79.52   +64%
+
+assumptions: opex $96m in 2027; gross margin ramps 40% +8pts/yr to the cap; tax 21% after six profitable years of NOL shield;
+licence income treated as ~98% margin; raises of $150m whenever cash < $75m. Curves: see comments at top.
