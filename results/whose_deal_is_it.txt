@@ -1,0 +1,15 @@
+Duggan cost per share $8.34
+company value at which Duggan breaks even: equity $614m, EV $424m
+Farapulse 100% implied $616m, Affera reported $925m
+today's EV $3,368m
+
+   deal EV  per share   Duggan  buyer at $48.37
+$     616m $    10.95     1.3x            -77%
+$     925m $    15.15     1.8x            -69%
+$   1,500m $    22.97     2.8x            -53%
+$   2,000m $    29.77     3.6x            -38%
+$   2,500m $    36.56     4.4x            -24%
+$   3,000m $    43.36     5.2x            -10%
+$   3,366m $    48.34     5.8x             -0%
+$   4,000m $    56.96     6.8x            +18%
+$   5,000m $    70.55     8.5x            +46%

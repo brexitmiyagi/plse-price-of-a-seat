@@ -1,0 +1,10 @@
+hurdle 10%: 2033 sales needed $1,798m = 54% of BSX's whole 2025 EP sales
+hurdle 12%: 2033 sales needed $2,040m = 61% of BSX's whole 2025 EP sales
+hurdle 14%: 2033 sales needed $2,309m = 69% of BSX's whole 2025 EP sales
+value per share by 2033 sales (12% hurdle, BSX multiple, plus Sep cash):
+  $  150m -> $  5.94
+  $  300m -> $  9.31
+  $  500m -> $ 13.80
+  $  800m -> $ 20.53
+  $1,200m -> $ 29.51
+  $2,000m -> $ 47.47

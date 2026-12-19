@@ -1,0 +1,7 @@
+feb ATM: 2.31m shares at $24.94 net
+aug ATM: 1.50m shares at $49.57 net
+sep ATM: 0.21m shares at $51.48 net
+9M total $142.7m for 4.02m shares, avg $35.51 net
+Q3 ATM $45.69 net vs Q3 VWAP $45.16; ATM = 6.8% of Q3 volume
+Q3 ATM price / 2024 rights price = 4.6x; / Duggan avg cost = 5.5x
+cash covers 12.4 quarters at the Q3 burn

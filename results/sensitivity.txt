@@ -1,0 +1,22 @@
+EV today $3,368m at $48.37
+
+2033 sales needed ($m) to justify today's price
+disc        3.65x     5.00x     6.74x     9.00x
+10%        1,798     1,313       974       729
+12%        2,040     1,489     1,105       827
+14%        2,309     1,686     1,251       937
+
+value per share if 2033 sales = $500m (no dilution)
+disc        3.65x     5.00x     6.74x     9.00x
+10%        15.31     20.02     26.09     33.97
+12%        13.80     17.95     23.30     30.25
+14%        12.49     16.16     20.88     27.02
+
+value per share if 2033 sales = $1,000m (no dilution)
+disc        3.65x     5.00x     6.74x     9.00x
+10%        28.04     37.46     49.60     65.37
+12%        25.02     33.32     44.03     57.93
+14%        22.41     29.74     39.20     51.48
+
+for scale: one published 2033 estimate exists, $334m (Seeking Alpha consensus, 1 analyst)
+BSX whole EP business 2025: $3,325m

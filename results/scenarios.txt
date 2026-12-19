@@ -1,0 +1,9 @@
+price 48.37  shares 73.55m  cash $189.2m  BSX EV/sales 3.65x
+precedents: Farapulse 100% implied $616m, Affera reported $925m
+ 10%  $ 61.58  Strategic buys the whole company in 2028 at $5.0B EV (5.4x Affera)
+ 30%  $ 29.51  Partner route works, 2033 sales $1.2B
+ 35%  $ 13.80  Approved, slow independent ramp, 2033 sales $500M
+ 25%  $  5.94  Delay or safety problem, 2033 sales $150M
+probability-weighted value $21.32 vs price $48.37 (-56%)
+2033 sales needed to justify today's price at 12%: $2,040m
+note: no dilution assumed, which flatters every scenario except the takeout
