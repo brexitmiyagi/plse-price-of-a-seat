@@ -1,0 +1,49 @@
+item,value,unit,source
+plse_close_2026_12_18,48.37,usd,Nasdaq historical (PLSE)
+plse_close_2025_12_31,13.73,usd,Nasdaq historical (PLSE)
+plse_shares_2026_11_02,73548924,shares,PLSE 10-Q Q3 2026 cover
+plse_cash_and_securities_2026_09_30,189.2,usd_m,PLSE Q3 2026 press release (8-K ex99.1 5 Nov 2026)
+plse_q3_operating_cash_burn,15.3,usd_m,PLSE Q3 2026 press release
+plse_q3_revenue,0.395,usd_m,PLSE 10-Q XBRL RevenueFromContractWithCustomer Q3 2026
+plse_9m_revenue,1.230,usd_m,PLSE 10-Q XBRL
+plse_9m_net_loss,66.289,usd_m,PLSE 10-Q XBRL NetIncomeLoss
+atm_9m_shares,4017001,shares,PLSE 10-Q Q3 2026 equity note
+atm_9m_net_proceeds,142.660,usd_m,PLSE 10-Q Q3 2026 equity note
+atm_q3_shares,2097180,shares,PLSE 10-Q Q3 2026 equity note
+atm_q3_net_proceeds,95.810,usd_m,PLSE 10-Q Q3 2026 equity note
+atm_feb_shares,2308770,shares,PLSE 10-Q Q3 2026 (February 2026 ATM nine months)
+atm_feb_net,57.579,usd_m,PLSE 10-Q Q3 2026
+atm_aug_shares,1495887,shares,PLSE 10-Q Q3 2026
+atm_aug_net,74.149,usd_m,PLSE 10-Q Q3 2026
+atm_sep_shares,212344,shares,PLSE 10-Q Q3 2026
+atm_sep_net,10.932,usd_m,PLSE 10-Q Q3 2026
+q3_trading_volume,31062277,shares,Nasdaq historical sum 1 Jul-30 Sep 2026
+q3_vwap,45.16,usd,Nasdaq historical (my volume-weighted calc)
+duggan_shares_2026_05_11,49706423,shares,Schedule 13D/A No.17 (13 May 2026)
+duggan_cost_usd,414666603,usd,Schedule 13D/A No.17 Item 3
+rights_offering_2024_price,10.00,usd,PLSE 10-Q Q3 2026 (2024 Rights Offering units)
+short_interest_2026_11_30,2732429,shares,Nasdaq short interest
+days_to_cover_2026_11_30,8.37,days,Nasdaq short interest
+bsx_ep_2023,800,usd_m,BSX 10-K 2025 net sales table
+bsx_ep_2024,1904,usd_m,BSX 10-K 2025
+bsx_ep_2025,3325,usd_m,BSX 10-K 2025
+bsx_ep_9m_2025,2435,usd_m,BSX 10-Q Q3 2026
+bsx_ep_9m_2026,2637,usd_m,BSX 10-Q Q3 2026
+bsx_ep_q3_2025,865,usd_m,BSX 10-Q Q3 2026
+bsx_ep_q3_2026,816,usd_m,BSX 10-Q Q3 2026
+bsx_ep_us_q3_2025,607,usd_m,BSX 10-Q Q3 2026
+bsx_ep_us_q3_2026,556,usd_m,BSX 10-Q Q3 2026
+bsx_ev_sales_ttm,3.65,x,Seeking Alpha BSX valuation (19 Dec 2026)
+bsx_ev_sales_5y_avg,6.74,x,Seeking Alpha BSX valuation (19 Dec 2026)
+mdt_ept_q2fy27,2157,usd_m,MDT 10-Q quarter ended 30 Oct 2026
+mdt_ept_q2fy26,1825,usd_m,MDT 10-Q quarter ended 30 Oct 2026
+farapulse_upfront_2021,450,usd_m,BSX 10-K 2021 (for remaining ~73%)
+farapulse_prior_stake,0.27,fraction,BSX 10-K 2021
+affera_reported_price_2022,925,usd_m,Star Tribune 10 Jan 2022 (Piper Sandler; MDT did not disclose)
+affera_contingent_on_fda,250,usd_m,Star Tribune 10 Jan 2022
+hopd_apc5213_2025,24532,usd,BSX CY2026 OPPS/ASC final rule memo (APC 5213)
+hopd_apc5213_2026,26704,usd,BSX CY2026 memo; BSX FARAPULSE coding guide 2026
+asc_93656_2026,20256,usd,BSX CY2026 memo; Medtronic CAS reimbursement guide Jan 2026
+physician_93656_2026,807,usd,BSX FARAPULSE coding guide 2026; Medtronic CAS guide Jan 2026
+drg273_fy2026,30020,usd,BSX coding guide / Medtronic CAS guide (FY2026)
+drg274_fy2026,23953,usd,BSX coding guide / Medtronic CAS guide (FY2026)
